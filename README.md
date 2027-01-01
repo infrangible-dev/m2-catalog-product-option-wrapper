@@ -11,6 +11,12 @@ classes:
 - `field-wrapper-<code>`, if the option has a code (for example from
   [Infrangible Catalog Product Option Code](https://www.infrangible.dev/modules/catalog-product-option-code))
 
+## Hyvä
+
+For stores with a Hyvä theme, install
+[Infrangible Catalog Product Option Wrapper Hyvä](https://www.infrangible.dev/modules/catalog-product-option-wrapper-hyva)
+(`infrangible/m2-catalog-product-option-wrapper-hyva`) as well.
+
 ## Requirements
 
 - Magento Open Source or Adobe Commerce 2.4.6 or newer
